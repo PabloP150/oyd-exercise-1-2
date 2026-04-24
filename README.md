@@ -2,7 +2,7 @@
 
 **Course:** Optimizaciones y Desempeño — Cloud Deployment Automation
 **Session:** 1 — April 23, 2026
-**Autor:** Pablo Pineda
+**Autores:** Pablo Pineda, Christian Martinez
 
 ---
 
